@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-o-primary-50: #e6aff3;
+  --color-o-primary-100: #d98de9;
+  --color-o-primary-200: #cc6cdf;
+  --color-o-primary-300: #bf4ad5;
+  --color-o-primary-400: #b229cb;
+  --color-o-primary-500: #9910b1;
+  --color-o-primary-600: #770c8a;
+  --color-o-primary-700: #550863;
+  --color-o-primary-800: #33043c;
+  --color-o-primary-900: #110115;
+}
